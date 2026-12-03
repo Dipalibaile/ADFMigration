@@ -1,0 +1,16 @@
+{
+	"name": "adfdevcarnivalproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b3db99b2-ce6d-4c12-bb51-280f725b8d79",
+		"tenantId": "754d8407-3675-47cf-95f1-b646bbe6eec2"
+	}
+}

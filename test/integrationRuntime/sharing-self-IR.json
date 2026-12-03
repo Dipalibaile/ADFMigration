@@ -1,0 +1,12 @@
+{
+	"name": "sharing-self-IR",
+	"properties": {
+		"type": "SelfHosted",
+		"typeProperties": {
+			"linkedInfo": {
+				"resourceId": "/subscriptions/11862157-323f-4978-8c49-0c758f7946ce/resourcegroups/rg_dev_chevronproject/providers/Microsoft.DataFactory/factories/adfdevhpreportproject/integrationruntimes/integrationRuntime2",
+				"authorizationType": "Rbac"
+			}
+		}
+	}
+}

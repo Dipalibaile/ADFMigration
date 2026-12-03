@@ -1,0 +1,21 @@
+{
+	"name": "LS_LUKUP_MAX_VALUE",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-SUCGJ11\\SQLEXPRESS",
+			"database": "RetailDW_Dev",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "Dipali123",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI2YWZkODFkMS1jZWMzLTRhN2QtYWU3Ny0xMzQ0ZjM5ZjBhOWYiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "sharing-self-IR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"name": "LS_Parent_SqlServer",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "DESKTOP-SUCGJ11\\SQLEXPRESS",
+			"database": "RetailDW_Dev",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "Dipali123",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI5NWYzMmY0Zi05NTE5LTQ2YjItYjdhNS1mNmEzYjhjMjEyODMiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "sharing-self-IR",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
