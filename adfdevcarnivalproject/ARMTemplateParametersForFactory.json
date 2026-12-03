@@ -1,0 +1,102 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevcarnivalproject"
+		},
+		"ADLS_SQL_PARQUET_accountKey": {
+			"value": ""
+		},
+		"DS_CHILD_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LUKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_OnPrem_SQLSERVER_DW_password": {
+			"value": ""
+		},
+		"LS_PARENT1_SQLSERVER_DW_password": {
+			"value": ""
+		},
+		"LS_Parent_SqlServer_password": {
+			"value": ""
+		},
+		"LS_Parent_SqlServer_DW_password": {
+			"value": ""
+		},
+		"ADLS_SQL_PARQUET_properties_typeProperties_url": {
+			"value": "https://adfdevcarnivalproject.dfs.core.windows.net/"
+		},
+		"DS_CHILD_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"DS_CHILD_MAX_VALUE_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"DS_CHILD_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"LS_LUKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_LUKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"LS_LUKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"LS_Parent_SqlServer_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"LS_Parent_SqlServer_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_server": {
+			"value": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_database": {
+			"value": "RetailDW_Dev"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_userName": {
+			"value": "Dipali123"
+		},
+		"sharing-self-IR_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/11862157-323f-4978-8c49-0c758f7946ce/resourcegroups/rg_dev_chevronproject/providers/Microsoft.DataFactory/factories/adfdevhpreportproject/integrationruntimes/integrationRuntime2"
+		}
+	}
+}

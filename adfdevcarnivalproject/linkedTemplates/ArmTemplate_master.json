@@ -1,0 +1,259 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adfdevcarnivalproject"
+		},
+		"ADLS_SQL_PARQUET_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'ADLS_SQL_PARQUET'"
+		},
+		"DS_CHILD_MAX_VALUE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'DS_CHILD_MAX_VALUE'"
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_LKUP_MAX_VALUE'"
+		},
+		"LS_LUKUP_MAX_VALUE_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_LUKUP_MAX_VALUE'"
+		},
+		"LS_OnPrem_SQLSERVER_DW_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_OnPrem_SQLSERVER_DW'"
+		},
+		"LS_PARENT1_SQLSERVER_DW_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_PARENT1_SQLSERVER_DW'"
+		},
+		"LS_Parent_SqlServer_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_Parent_SqlServer'"
+		},
+		"LS_Parent_SqlServer_DW_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'LS_Parent_SqlServer_DW'"
+		},
+		"ADLS_SQL_PARQUET_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adfdevcarnivalproject.dfs.core.windows.net/"
+		},
+		"DS_CHILD_MAX_VALUE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"DS_CHILD_MAX_VALUE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"DS_CHILD_MAX_VALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"LS_LUKUP_MAX_VALUE_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_LUKUP_MAX_VALUE_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"LS_LUKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"LS_Parent_SqlServer_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"LS_Parent_SqlServer_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-SUCGJ11\\SQLEXPRESS"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "RetailDW_Dev"
+		},
+		"LS_Parent_SqlServer_DW_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Dipali123"
+		},
+		"sharing-self-IR_properties_typeProperties_linkedInfo_resourceId": {
+			"type": "string",
+			"defaultValue": "/subscriptions/11862157-323f-4978-8c49-0c758f7946ce/resourcegroups/rg_dev_chevronproject/providers/Microsoft.DataFactory/factories/adfdevhpreportproject/integrationruntimes/integrationRuntime2"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adfdevcarnivalproject_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"ADLS_SQL_PARQUET_accountKey": {
+						"value": "[parameters('ADLS_SQL_PARQUET_accountKey')]"
+					},
+					"DS_CHILD_MAX_VALUE_password": {
+						"value": "[parameters('DS_CHILD_MAX_VALUE_password')]"
+					},
+					"LS_LKUP_MAX_VALUE_password": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_password')]"
+					},
+					"LS_LUKUP_MAX_VALUE_password": {
+						"value": "[parameters('LS_LUKUP_MAX_VALUE_password')]"
+					},
+					"LS_OnPrem_SQLSERVER_DW_password": {
+						"value": "[parameters('LS_OnPrem_SQLSERVER_DW_password')]"
+					},
+					"LS_PARENT1_SQLSERVER_DW_password": {
+						"value": "[parameters('LS_PARENT1_SQLSERVER_DW_password')]"
+					},
+					"LS_Parent_SqlServer_password": {
+						"value": "[parameters('LS_Parent_SqlServer_password')]"
+					},
+					"LS_Parent_SqlServer_DW_password": {
+						"value": "[parameters('LS_Parent_SqlServer_DW_password')]"
+					},
+					"ADLS_SQL_PARQUET_properties_typeProperties_url": {
+						"value": "[parameters('ADLS_SQL_PARQUET_properties_typeProperties_url')]"
+					},
+					"DS_CHILD_MAX_VALUE_properties_typeProperties_server": {
+						"value": "[parameters('DS_CHILD_MAX_VALUE_properties_typeProperties_server')]"
+					},
+					"DS_CHILD_MAX_VALUE_properties_typeProperties_database": {
+						"value": "[parameters('DS_CHILD_MAX_VALUE_properties_typeProperties_database')]"
+					},
+					"DS_CHILD_MAX_VALUE_properties_typeProperties_userName": {
+						"value": "[parameters('DS_CHILD_MAX_VALUE_properties_typeProperties_userName')]"
+					},
+					"sharing-self-IR_properties_typeProperties_linkedInfo_resourceId": {
+						"value": "[parameters('sharing-self-IR_properties_typeProperties_linkedInfo_resourceId')]"
+					},
+					"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_properties_typeProperties_server')]"
+					},
+					"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_properties_typeProperties_database')]"
+					},
+					"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_LKUP_MAX_VALUE_properties_typeProperties_userName')]"
+					},
+					"LS_LUKUP_MAX_VALUE_properties_typeProperties_server": {
+						"value": "[parameters('LS_LUKUP_MAX_VALUE_properties_typeProperties_server')]"
+					},
+					"LS_LUKUP_MAX_VALUE_properties_typeProperties_database": {
+						"value": "[parameters('LS_LUKUP_MAX_VALUE_properties_typeProperties_database')]"
+					},
+					"LS_LUKUP_MAX_VALUE_properties_typeProperties_userName": {
+						"value": "[parameters('LS_LUKUP_MAX_VALUE_properties_typeProperties_userName')]"
+					},
+					"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_server": {
+						"value": "[parameters('LS_OnPrem_SQLSERVER_DW_properties_typeProperties_server')]"
+					},
+					"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_database": {
+						"value": "[parameters('LS_OnPrem_SQLSERVER_DW_properties_typeProperties_database')]"
+					},
+					"LS_OnPrem_SQLSERVER_DW_properties_typeProperties_userName": {
+						"value": "[parameters('LS_OnPrem_SQLSERVER_DW_properties_typeProperties_userName')]"
+					},
+					"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_server": {
+						"value": "[parameters('LS_PARENT1_SQLSERVER_DW_properties_typeProperties_server')]"
+					},
+					"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_database": {
+						"value": "[parameters('LS_PARENT1_SQLSERVER_DW_properties_typeProperties_database')]"
+					},
+					"LS_PARENT1_SQLSERVER_DW_properties_typeProperties_userName": {
+						"value": "[parameters('LS_PARENT1_SQLSERVER_DW_properties_typeProperties_userName')]"
+					},
+					"LS_Parent_SqlServer_properties_typeProperties_server": {
+						"value": "[parameters('LS_Parent_SqlServer_properties_typeProperties_server')]"
+					},
+					"LS_Parent_SqlServer_properties_typeProperties_database": {
+						"value": "[parameters('LS_Parent_SqlServer_properties_typeProperties_database')]"
+					},
+					"LS_Parent_SqlServer_properties_typeProperties_userName": {
+						"value": "[parameters('LS_Parent_SqlServer_properties_typeProperties_userName')]"
+					},
+					"LS_Parent_SqlServer_DW_properties_typeProperties_server": {
+						"value": "[parameters('LS_Parent_SqlServer_DW_properties_typeProperties_server')]"
+					},
+					"LS_Parent_SqlServer_DW_properties_typeProperties_database": {
+						"value": "[parameters('LS_Parent_SqlServer_DW_properties_typeProperties_database')]"
+					},
+					"LS_Parent_SqlServer_DW_properties_typeProperties_userName": {
+						"value": "[parameters('LS_Parent_SqlServer_DW_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": []
+		}
+	]
+}
